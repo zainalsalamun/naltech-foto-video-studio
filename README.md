@@ -4,16 +4,15 @@ Editor video lokal untuk memisahkan subjek, menyesuaikan siluet dan mengganti la
 
 ## Sebelum dan sesudah
 
-Kiri menampilkan rekaman asli, kanan menampilkan hasil penyesuaian siluet dan penggantian latar dengan panorama senja Mekkah. Kedua sisi diambil pada waktu yang sama. Wajah diburamkan di kedua sisi khusus untuk pratinjau ini.
+Foto asli di kiri dan hasil penyesuaian siluet dengan AI di kanan. Wajah diburamkan di kedua sisi untuk menjaga privasi. Kedua contoh foto ini dibuat terpisah dari skrip video.
 
-![Perbandingan saat berdiri dengan wajah diburamkan di kedua sisi](docs/before-after.png)
+### Foto 1 · Pose menyamping
 
-<details>
-<summary>Lihat perbandingan saat melangkah</summary>
+![Perbandingan siluet dari samping](docs/foto-1.png)
 
-![Perbandingan saat melangkah dengan wajah diburamkan di kedua sisi](docs/before-after-gerak.png)
+### Foto 2 · Pose menghadap depan
 
-</details>
+![Perbandingan siluet dari depan](docs/foto-2.png)
 
 ## Proyek lokal
 
