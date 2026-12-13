@@ -2,6 +2,19 @@
 
 Editor video lokal untuk memisahkan subjek, menyesuaikan siluet dan mengganti latar. Jalankan dari folder proyek. Hasil di folder `outputs` akan diganti setiap kali render.
 
+## Sebelum dan sesudah
+
+Kiri menampilkan rekaman asli, kanan menampilkan hasil penyesuaian siluet dan penggantian latar dengan panorama senja Mekkah. Kedua sisi diambil pada waktu yang sama. Wajah diburamkan di kedua sisi khusus untuk pratinjau ini.
+
+![Perbandingan saat berdiri dengan wajah diburamkan di kedua sisi](docs/before-after.png)
+
+<details>
+<summary>Lihat perbandingan saat melangkah</summary>
+
+![Perbandingan saat melangkah dengan wajah diburamkan di kedua sisi](docs/before-after-gerak.png)
+
+</details>
+
 ## Proyek lokal
 
 - Folder di Mac ini — `~/development/naltech/naltech-foto-video-studio`
