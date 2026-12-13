@@ -4,15 +4,19 @@ Editor video lokal untuk memisahkan subjek, menyesuaikan siluet dan mengganti la
 
 ## Sebelum dan sesudah
 
-Foto asli di kiri dan hasil penyesuaian siluet dengan AI di kanan. Wajah diburamkan di kedua sisi untuk menjaga privasi. Kedua contoh foto ini dibuat terpisah dari skrip video.
+Setiap pasangan menampilkan momen yang sama dari video asli di kiri dan hasil penyesuaian siluet di kanan. Wajah diburamkan di kedua sisi untuk menjaga privasi. Kedua Reel ini menggunakan pengaturan terpisah dari preset video lokal di repositori ini.
 
-### Foto 1 · Pose menyamping
+### Mekkah · Senja di Jabal Khandamah
 
-![Perbandingan siluet dari samping](docs/foto-1.png)
+![Perbandingan siluet dengan latar Kota Mekkah saat senja](docs/mekkah.png)
 
-### Foto 2 · Pose menghadap depan
+Sumber video [@umrohpictura](https://www.instagram.com/reel/DfMbCh8zjUH/)
 
-![Perbandingan siluet dari depan](docs/foto-2.png)
+### Madinah · Detik ke-17
+
+![Perbandingan siluet perempuan berbaju hijau muda di dekat dinding batu](docs/madinah.png)
+
+Sumber video [@umrohmotion](https://www.instagram.com/reel/Dg1UK_kt3LH/)
 
 ## Proyek lokal
 
